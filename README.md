@@ -58,4 +58,4 @@ StudentOS is a premium, university-grade academic management and AI mentoring pl
 
 ## 📁 Database Schema Setup
 
-To create the database structure on your Supabase instance, please review the [Database Setup Guide](file:///c:/Users/yashb/OneDrive/Pictures/Desktop/spd/database_setup_guide.md) and copy the SQL script inside [studentos_premium_schema.sql](file:///c:/Users/yashb/OneDrive/Pictures/Desktop/spd/supabase/migrations/20260623000000_studentos_premium_schema.sql) into the Supabase Console SQL Editor.
+To create the database structure on your Supabase instance, please review the [Database Setup Guide](database_setup_guide.md) and copy the SQL script inside [studentos_premium_schema.sql](supabase/migrations/20260623000000_studentos_premium_schema.sql) into the Supabase Console SQL Editor.
