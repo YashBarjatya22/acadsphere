@@ -7,7 +7,7 @@ This guide explains how to initialize and configure your Supabase PostgreSQL dat
 ## Step 1: Copy the SQL Schema Script
 
 Navigate to the project migrations folder:
-- [studentos_premium_schema.sql](file:///c:/Users/yashb/OneDrive/Pictures/Desktop/spd/supabase/migrations/20260623000000_studentos_premium_schema.sql)
+- [studentos_premium_schema.sql](supabase/migrations/20260623000000_studentos_premium_schema.sql)
 
 Copy the entire content of that SQL file.
 
